@@ -82,3 +82,8 @@ Q群-森のコミュニティ
 ## 免责声明
 
 详见 [DISCLAIMER.md](DISCLAIMER.md)。
+
+## 转载者 / 发布者免责声明
+
+详见 [REPOST_DISCLAIMER.md](REPOST_DISCLAIMER.md)。
+
