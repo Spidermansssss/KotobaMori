@@ -1,4 +1,14 @@
-DISCLAIMER
+# 免责声明 / DISCLAIMER
+
+## 中文版
+
+本软件及所有相关资源均按"现状"（AS IS）提供，不提供任何形式的担保，无论是明示的还是暗示的，包括但不限于对适销性、特定用途适用性及不侵权的担保。
+
+在任何情况下，作者或版权持有人均不对任何索赔、损害或其他责任承担责任，无论该责任基于合同诉讼、侵权诉讼或其他法律理论，也无论是否因本软件、本软件的使用或其他与本软件相关的事宜而引起。
+
+---
+
+## English
 
 THE SOFTWARE AND ALL RELATED RESOURCES ARE PROVIDED "AS IS", WITHOUT WARRANTY
 OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
